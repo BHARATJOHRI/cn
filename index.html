@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top 50 Computer Network Interview Questions</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 38px;
+}
+
+.section-title {
+    margin-top: 50px;
+    font-size: 26px;
+    border-left: 6px solid #00d4ff;
+    padding-left: 10px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.15);
+}
+
+.question {
+    font-weight: bold;
+    color: #00e0ff;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin: 5px 0 0 20px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>🌐 Top 50 Computer Network Interview Questions</h1>
+<p style="text-align:center;">Detailed & Easy Answers</p>
+
+<!-- BASIC LEVEL -->
+<h2 class="section-title">🔹 BASIC LEVEL (1–15)</h2>
+
+<div class="card">
+<div class="question">1️⃣ What is a Computer Network?</div>
+<p>A computer network is a collection of devices connected together to share data and resources like files, printers, and internet.</p>
+</div>
+
+<div class="card">
+<div class="question">2️⃣ What are LAN, MAN, and WAN?</div>
+<ul>
+<li><b>LAN:</b> Small area like home/office</li>
+<li><b>MAN:</b> Covers a city</li>
+<li><b>WAN:</b> Covers large area like Internet</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="question">3️⃣ What is an IP Address?</div>
+<p>A logical address assigned to each device to identify it on a network. Example: 192.168.1.10</p>
+</div>
+
+<div class="card">
+<div class="question">4️⃣ IPv4 vs IPv6?</div>
+<ul>
+<li>IPv4 – 32-bit, limited addresses</li>
+<li>IPv6 – 128-bit, huge address space</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="question">5️⃣ What is a MAC Address?</div>
+<p>A physical hardware address assigned to a network card. Permanent and works at Data Link layer.</p>
+</div>
+
+<div class="card">
+<div class="question">6️⃣ What is Subnet Mask?</div>
+<p>Divides IP into network and host parts. Example: 255.255.255.0</p>
+</div>
+
+<div class="card">
+<div class="question">7️⃣ What is DNS?</div>
+<p>DNS converts domain names into IP addresses.</p>
+</div>
+
+<div class="card">
+<div class="question">8️⃣ What is DHCP?</div>
+<p>Automatically assigns IP addresses to devices.</p>
+</div>
+
+<div class="card">
+<div class="question">9️⃣ Explain OSI Model.</div>
+<ul>
+<li>Physical</li>
+<li>Data Link</li>
+<li>Network</li>
+<li>Transport</li>
+<li>Session</li>
+<li>Presentation</li>
+<li>Application</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="question">🔟 What is TCP/IP Model?</div>
+<p>Network Access, Internet, Transport, Application layers.</p>
+</div>
+
+<div class="card">
+<div class="question">1️⃣1️⃣ TCP vs UDP?</div>
+<ul>
+<li><b>TCP:</b> Reliable, slower</li>
+<li><b>UDP:</b> Faster, no guarantee</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="question">1️⃣2️⃣ What is Router?</div>
+<p>Connects different networks and routes data.</p>
+</div>
+
+<div class="card">
+<div class="question">1️⃣3️⃣ What is Switch?</div>
+<p>Connects devices in same network using MAC address.</p>
+</div>
+
+<div class="card">
+<div class="question">1️⃣4️⃣ What is Hub?</div>
+<p>Sends data to all connected devices.</p>
+</div>
+
+<div class="card">
+<div class="question">1️⃣5️⃣ What is Modem?</div>
+<p>Converts digital signals into analog signals for internet.</p>
+</div>
+
+<!-- OSI & PROTOCOL -->
+<h2 class="section-title">🔹 OSI & PROTOCOL (16–25)</h2>
+
+<div class="card"><div class="question">16️⃣ What is Encapsulation?</div><p>Adding headers at each OSI layer while sending data.</p></div>
+<div class="card"><div class="question">17️⃣ Transport Layer?</div><p>Ensures end-to-end communication using TCP/UDP.</p></div>
+<div class="card"><div class="question">18️⃣ Network Layer?</div><p>Handles IP addressing and routing.</p></div>
+<div class="card"><div class="question">19️⃣ Port Number?</div><p>Identifies application service. Example: 80, 443.</p></div>
+<div class="card"><div class="question">20️⃣ Socket?</div><p>IP Address + Port Number.</p></div>
+<div class="card"><div class="question">21️⃣ ARP?</div><p>Converts IP to MAC address.</p></div>
+<div class="card"><div class="question">22️⃣ ICMP?</div><p>Used for error reporting (Ping).</p></div>
+<div class="card"><div class="question">23️⃣ HTTP?</div><p>Protocol for web communication (Port 80).</p></div>
+<div class="card"><div class="question">24️⃣ HTTPS?</div><p>Secure HTTP using SSL/TLS (Port 443).</p></div>
+<div class="card"><div class="question">25️⃣ Well-Known Ports?</div>
+<ul>
+<li>FTP – 21</li>
+<li>SSH – 22</li>
+<li>HTTP – 80</li>
+<li>HTTPS – 443</li>
+<li>SMTP – 25</li>
+</ul>
+</div>
+
+<!-- ROUTING -->
+<h2 class="section-title">🔹 ROUTING & SWITCHING (26–35)</h2>
+
+<div class="card"><div class="question">26️⃣ Routing?</div><p>Finding best path for data transmission.</p></div>
+<div class="card"><div class="question">27️⃣ Static vs Dynamic Routing?</div><p>Static is manual, Dynamic is automatic.</p></div>
+<div class="card"><div class="question">28️⃣ NAT?</div><p>Converts private IP to public IP.</p></div>
+<div class="card"><div class="question">29️⃣ VLAN?</div><p>Logically separates networks in same switch.</p></div>
+<div class="card"><div class="question">30️⃣ Default Gateway?</div><p>Router address to access outside network.</p></div>
+<div class="card"><div class="question">31️⃣ CIDR?</div><p>Flexible IP allocation using slash notation.</p></div>
+<div class="card"><div class="question">32️⃣ Routing Table?</div><p>Stores route paths in router.</p></div>
+<div class="card"><div class="question">33️⃣ STP?</div><p>Prevents loops in switched network.</p></div>
+<div class="card"><div class="question">34️⃣ Public vs Private IP?</div><p>Private used inside network, Public used on internet.</p></div>
+<div class="card"><div class="question">35️⃣ Layer 3 Switch?</div><p>Performs routing + switching.</p></div>
+
+<!-- SECURITY -->
+<h2 class="section-title">🔹 SECURITY (36–45)</h2>
+
+<div class="card"><div class="question">36️⃣ Firewall?</div><p>Filters incoming and outgoing traffic.</p></div>
+<div class="card"><div class="question">37️⃣ VPN?</div><p>Creates secure encrypted tunnel.</p></div>
+<div class="card"><div class="question">38️⃣ Encryption?</div><p>Converts readable data into unreadable form.</p></div>
+<div class="card"><div class="question">39️⃣ SSL/TLS?</div><p>Protocols for secure communication.</p></div>
+<div class="card"><div class="question">40️⃣ Proxy?</div><p>Acts as intermediary between client and internet.</p></div>
+<div class="card"><div class="question">41️⃣ Packet Sniffing?</div><p>Capturing and analyzing packets.</p></div>
+<div class="card"><div class="question">42️⃣ DDoS?</div><p>Multiple systems flood server with traffic.</p></div>
+<div class="card"><div class="question">43️⃣ Phishing?</div><p>Fake emails/websites to steal data.</p></div>
+<div class="card"><div class="question">44️⃣ Two-Factor Authentication?</div><p>Password + OTP verification.</p></div>
+<div class="card"><div class="question">45️⃣ Network Monitoring?</div><p>Tracking network performance and security.</p></div>
+
+<!-- ADVANCED -->
+<h2 class="section-title">🔹 ADVANCED (46–50)</h2>
+
+<div class="card"><div class="question">46️⃣ What happens when typing URL?</div>
+<ul>
+<li>DNS lookup</li>
+<li>TCP handshake</li>
+<li>HTTP request</li>
+<li>Server response</li>
+<li>Browser renders page</li>
+</ul>
+</div>
+
+<div class="card"><div class="question">47️⃣ TCP 3-Way Handshake?</div>
+<ul>
+<li>SYN</li>
+<li>SYN-ACK</li>
+<li>ACK</li>
+</ul>
+</div>
+
+<div class="card"><div class="question">48️⃣ Congestion Control?</div><p>Controls traffic to avoid overload.</p></div>
+<div class="card"><div class="question">49️⃣ Troubleshoot Slow Network?</div>
+<ul>
+<li>Check cables</li>
+<li>Ping test</li>
+<li>Check bandwidth</li>
+<li>Restart router</li>
+</ul>
+</div>
+
+<div class="card"><div class="question">50️⃣ Troubleshooting Tools?</div>
+<ul>
+<li>Ping</li>
+<li>Tracert</li>
+<li>Wireshark</li>
+<li>Netstat</li>
+<li>Nslookup</li>
+</ul>
+</div>
+
+<div class="footer">
+© 2026 Computer Network Interview Preparation | Designed for Learning 🚀
+</div>
+
+</div>
+</body>
+</html>
